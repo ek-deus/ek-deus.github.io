@@ -1,6 +1,7 @@
 ---
 title: 'Yandex Cloud с нуля: от одной ВМ до стенда с GitLab, Runner и Prometheus'
 description: 'Два развёртывания в Yandex Cloud с Terraform и Ansible. Команды, реальные скриншоты, схемы Archify, DuckDNS, Let’s Encrypt, Nginx Proxy Manager, GitLab CI и мониторинг.'
+youtubeId: '2lCV_q7pRDU'
 pubDate: '2026-11-27'
 tags: ['DevOps', 'Yandex Cloud', 'Terraform', 'Ansible', 'GitLab', 'Prometheus', 'Nginx Proxy Manager']
 ---
