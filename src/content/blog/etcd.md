@@ -81,6 +81,11 @@ etcd по умолчанию имеет **квоту backend = 2 ГБ** (`--quot
                в цикле                   exceeded"
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/etcd/etcd-nospace-effects-archify.svg" alt="etcd NOSPACE: симптомы по разбору инцидента" width="898" height="512" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/etcd/etcd-nospace-effects-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 ### Почему master-1 не возвращается после перезагрузки
 
 1. **NOSPACE блокирует любую запись.** При старте etcd на master-1 должен синхронизировать Raft-лог с лидером. Но лидер не может записать *ни одной* новой записи (включая записи о синхронизации), потому что alarm NOSPACE активен на master-2/3.
@@ -270,5 +275,10 @@ Triage (SSH) → Увеличить квоту в manifest → kubelet рест�
 alarm disarm → compact → defrag → вернуть master-1 →
 проверить API → 🎉
 ```
+
+<figure class="archify-diagram">
+  <img src="/images/etcd/etcd-recovery-archify.svg" alt="Порядок восстановления etcd из статьи" width="268" height="826" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/etcd/etcd-recovery-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 > **Главный вывод:** в 90% случаев `database space exceeded` лечится увеличением `--quota-backend-bytes` и последующей дефрагментацией. Полное пересоздание кластера - это крайняя мера, когда данные физически повреждены.

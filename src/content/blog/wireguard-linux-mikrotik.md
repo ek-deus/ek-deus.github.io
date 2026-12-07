@@ -18,6 +18,11 @@ tags: ['Mesh VPN', 'WireGuard', 'VPN', 'MikroTik', 'RouterOS', 'linux', 'network
   vpn.example.com:51820                             инициирует туннель
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/wireguard-linux-mikrotik/wireguard-site-to-site-archify.svg" alt="WireGuard site-to-site: MikroTik и Linux" width="1011" height="176" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/wireguard-linux-mikrotik/wireguard-site-to-site-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 В примере узлам B разрешено обращаться к HTTPS на `172.22.40.20`. Статические маршруты описывают площадки, firewall ограничивает потоки приложений. Подставьте реальные имена интерфейсов, endpoint и адреса. Прежде чем менять firewall, сохраните независимый административный доступ.
 
 ## Ключи и конфигурация Linux

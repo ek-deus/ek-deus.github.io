@@ -18,7 +18,7 @@ tags: ['K3s', 'Kubernetes', 'Yandex Cloud', 'Terraform', 'Ansible', 'DevOps']
   <img src="/images/k3s-yandex-cloud-terraform/k3s-topology-dark.svg" alt="K3s в Yandex Cloud. Оператор подключается по SSH к server, SSH до worker идёт через ProxyJump. Worker обращается к API server по TCP 6443 и выходит через NAT Gateway. Terraform хранит state в Object Storage.">
 </picture>
 
-*Схема сети. Доступ оператора, соединение worker с API и хранение Terraform state идут разными маршрутами.*
+*Схема сети в Archify. Доступ оператора, соединение worker с API и хранение Terraform state идут разными маршрутами.*
 
 Обе ВМ находятся в одной сети, одной подсети `10.60.64.0/24` и по умолчанию в зоне `ru-central1-a`. У server включён публичный NAT. Из интернета группа безопасности допускает только SSH с IPv4 оператора с маской `/32`. На worker заходим через `ProxyJump`. Для скачивания пакетов и образов worker использует маршрут по умолчанию через управляемый NAT Gateway. ВМ server выходит через собственный публичный NAT. [Как работает NAT Gateway в Yandex Cloud](https://yandex.cloud/ru/docs/vpc/concepts/gateways)
 

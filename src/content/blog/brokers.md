@@ -13,6 +13,11 @@ Kafka и RabbitMQ часто ставят рядом в списке «брок�
 
 ![Инфографика сравнивает модель очередей RabbitMQ и распределённый журнал Kafka](/images/kafka-rabbitmq-overview.svg)
 
+<figure class="archify-diagram">
+  <img src="/images/brokers/queue-vs-log-archify.svg" alt="RabbitMQ и Kafka: очередь и журнал" width="938" height="620" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/brokers/queue-vs-log-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 ## Короткий ответ
 
 - Выбирайте **RabbitMQ**, если важны гибкая маршрутизация, рабочие очереди, подтверждения, ограничение скорости потребителей и управление отдельными сообщениями.
@@ -22,6 +27,11 @@ Kafka и RabbitMQ часто ставят рядом в списке «брок�
 Это отправная точка, а не правило без исключений: у RabbitMQ есть Streams и super streams, а Kafka может обслуживать очередеподобные сценарии. Сравнивать нужно конкретные гарантии и эксплуатацию, а не название продукта.
 
 ![Карта выбора брокера по требованиям к доставке, маршрутизации и повторному чтению](/images/kafka-rabbitmq-decision.svg)
+
+<figure class="archify-diagram">
+  <img src="/images/brokers/broker-choice-archify.svg" alt="Выбор RabbitMQ или Kafka" width="840" height="652" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/brokers/broker-choice-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 ## Главное отличие — что происходит с сообщением после публикации
 
@@ -37,6 +47,11 @@ Exchange ── bindings/rules ──> Queue A ──> Consumer A
                          └───> Queue B ──> Consumer B
                                       ack после обработки
 ```
+
+<figure class="archify-diagram">
+  <img src="/images/brokers/rabbitmq-routing-archify.svg" alt="Маршрутизация сообщений в RabbitMQ" width="895" height="332" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/brokers/rabbitmq-routing-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 Разные типы exchange позволяют строить маршрутизацию по точному ключу (`direct`), шаблону (`topic`), всем подписанным очередям (`fanout`) или заголовкам (`headers`). Очередь — это обычно рабочий буфер: сообщения распределяются между конкурирующими потребителями, а после подтверждения удаляются согласно настройкам очереди.
 
@@ -54,6 +69,11 @@ Producer ──> topic: orders
                       ▲             ▲
                 consumer group A  consumer group B
 ```
+
+<figure class="archify-diagram">
+  <img src="/images/brokers/kafka-partitions-archify.svg" alt="Запись и чтение партиций Kafka" width="870" height="398" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/brokers/kafka-partitions-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 Каждая consumer group ведёт собственные offsets. Поэтому группа аналитики может прочитать те же события независимо от группы биллинга. Пока события не удалены политикой retention или компакцией, потребитель может вернуться к более раннему offset и обработать историю повторно.
 
@@ -90,6 +110,11 @@ Kafka transactions позволяют атомарно записывать вы
 В обоих случаях проектируйте обработчики так, чтобы повторная доставка не приводила к повторному списанию или созданию дубликатов. «Exactly once» нужно определять на границах конкретного процесса и хранилища, а не использовать как безусловное свойство брокера.
 
 ![Схема показывает подтверждение публикации, обработку и возможный повтор события при сбое](/images/kafka-rabbitmq-delivery.svg)
+
+<figure class="archify-diagram">
+  <img src="/images/brokers/broker-delivery-archify.svg" alt="Подтверждение и повторная доставка" width="920" height="469" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/brokers/broker-delivery-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 ## Задержка и пропускная способность
 

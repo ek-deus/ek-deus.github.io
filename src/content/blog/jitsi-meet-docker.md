@@ -26,6 +26,11 @@ Docker Compose поднимает несколько связанных серв
                                       аудио и видео участников
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/jitsi-meet-docker/jitsi-signaling-and-media-archify.svg" alt="Jitsi Meet: сигнализация и медиапоток" width="1039" height="332" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/jitsi-meet-docker/jitsi-signaling-and-media-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 Prosody отвечает за XMPP-сигнализацию, Jicofo координирует конференции, а JVB пересылает медиапотоки между участниками. Если JVB рекламирует недоступный адрес или UDP-порт закрыт, страница может открываться, но звонок не будет работать.
 
 ## Что подготовить

@@ -18,6 +18,11 @@ heroImage: ''
              захват пакетов
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/network-troubleshooting/network-diagnostics-archify.svg" alt="Маршрут сетевой диагностики" width="264" height="826" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/network-troubleshooting/network-diagnostics-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 Успешный `ping` не подтверждает доступность TCP-порта или корректную работу приложения. И наоборот: отсутствие ICMP-ответа не всегда означает, что сервис недоступен.
 
 ## Адресация и шлюз

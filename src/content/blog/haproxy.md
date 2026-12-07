@@ -166,6 +166,11 @@ backend tcp-backend
 1. Клиенты отправляют запросы на виртуальный IP (**VIP**), удерживаемый утилитой Keepalived.
 2. HAProxy, запущенный на мастер-нодах, принимает трафик на порту `6443` и распределяет его между API-серверами всех master-нод.
 
+<figure class="archify-diagram">
+  <img src="/images/haproxy/haproxy-kubernetes-api-archify.svg" alt="HAProxy и Keepalived перед Kubernetes API" width="1161" height="418" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/haproxy/haproxy-kubernetes-api-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 ### Конфигурация HAProxy для Kubernetes API (`/etc/haproxy/haproxy.cfg`)
 
 ```haproxy

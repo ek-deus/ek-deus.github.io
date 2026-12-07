@@ -34,6 +34,11 @@ Worker ────┼── клиентские сессии ──> PgBouncer
 Scheduler ─┘                         └── PostgreSQL backend N
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/pgbouncer-postgresql/pgbouncer-pool-archify.svg" alt="Клиентские сессии и серверные соединения PgBouncer" width="836" height="398" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/pgbouncer-postgresql/pgbouncer-pool-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 Клиент может оставаться подключённым к PgBouncer, даже если серверное соединение с PostgreSQL в данный момент ему не выделено. Когда клиент выполняет работу, PgBouncer выдаёт серверное соединение согласно выбранному режиму пула. После этого соединение может быть возвращено в пул и использовано другой клиентской сессией.
 
 Это разделяет два разных числа:

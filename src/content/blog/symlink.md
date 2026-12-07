@@ -27,6 +27,11 @@ heroImage: './1782193837.png'
  (Hard Link)
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/symlink/linux-hardlinks-archify.svg" alt="Hard link: два имени указывают на один inode" width="678" height="332" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/symlink/linux-hardlinks-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 #### Ключевые особенности жестких ссылок
 
 - **Один и тот же файл:** Оба файла (оригинал и ссылка) абсолютно равны. Изменение содержимого через один файл моментально отражается в другом.
@@ -54,6 +59,11 @@ heroImage: './1782193837.png'
                           │
 Symlink B     ───>  [ inode #67890 ]
 ```
+
+<figure class="archify-diagram">
+  <img src="/images/symlink/linux-symlink-archify.svg" alt="Symlink: собственный inode и путь к файлу" width="238" height="688" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/symlink/linux-symlink-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 #### Ключевые особенности символьных ссылок
 

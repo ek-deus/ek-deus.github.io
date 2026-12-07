@@ -75,6 +75,11 @@ done
   «leader changed» каждые 5–10 секунд (лог master-2)
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/etcd-ok/etcd-incident-chain-archify.svg" alt="etcd NOSPACE: цепочка событий по разбору инцидента" width="308" height="826" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/etcd-ok/etcd-incident-chain-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 ### Разбор каждой ошибки
 
 | Ошибка в логе | Корневая причина |

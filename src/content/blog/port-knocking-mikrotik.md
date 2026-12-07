@@ -23,6 +23,11 @@ Port Knocking позволяет временно разрешить соеди�
   |                               |
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/port-knocking-mikrotik/routeros-knock-sequence-archify.svg" alt="RouterOS: три стука и доступ с того же IP" width="560" height="439" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/port-knocking-mikrotik/routeros-knock-sequence-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 Каждый следующий стук должен прийти до истечения таймера предыдущего списка. Таймер доступа к SSH/Winbox начинается с третьего стука.
 
 Правила `add-src-to-address-list` добавляют динамические записи и пропускают пакет к следующим правилам. Поэтому после правил стука нужно отдельно отбросить сами knock-порты. Создавать фиктивные записи в address-list не требуется.
@@ -50,6 +55,11 @@ WAN-пакет → established/related: принять
           → SSH/Winbox и IP не в knock_open: отбросить
           → остальные пакеты: обработать текущими правилами firewall
 ```
+
+<figure class="archify-diagram">
+  <img src="/images/port-knocking-mikrotik/routeros-input-order-archify.svg" alt="RouterOS: порядок обработки пакета в input" width="948" height="404" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/port-knocking-mikrotik/routeros-input-order-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 Добавьте правила в `/ip firewall filter` в указанном порядке. Пример ниже ориентирован на стандартную конфигурацию RouterOS 7 и вставляет каждое правило перед правилом `defconf: drop all not coming from LAN`. Если у вас другой firewall, замените это имя на комментарий вашего общего drop-правила. Правила должны стоять после базовых правил для `established,related` и `invalid`, но до общего запрета входящего трафика. Перед ними не должно оставаться широкого правила, разрешающего SSH или Winbox с WAN.
 
@@ -83,6 +93,11 @@ add chain=input in-interface-list=WAN protocol=tcp dst-port=22,8291 action=drop 
     t0 ── до 15 с ────> t1 ── до 15 с ──> t2 ───── 60 с ──────> t3
     knock_1             knock_2             knock_open
 ```
+
+<figure class="archify-diagram">
+  <img src="/images/port-knocking-mikrotik/routeros-knock-windows-archify.svg" alt="RouterOS: интервалы стука и окно доступа" width="872" height="280" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/port-knocking-mikrotik/routeros-knock-windows-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 `in-interface-list=WAN` ограничивает правила пакетами, пришедшими с интерфейсов WAN. Если в вашей конфигурации WAN определяется иначе, используйте соответствующий список или интерфейс.
 

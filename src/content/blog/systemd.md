@@ -21,6 +21,11 @@ Boot: POST → UEFI/BIOS → GRUB → kernel + initramfs → PID 1 (systemd) →
 5. Ядро запускает `/sbin/init` (PID 1) - в современных системах это `systemd`
 6. systemd строит граф зависимостей unit-ов, запускает target-ы последовательно: `sysinit.target` → `basic.target` → `multi-user.target` → `graphical.target` (если есть GUI)
 
+<figure class="archify-diagram">
+  <img src="/images/systemd/linux-systemd-boot-archify.svg" alt="Загрузка Linux до systemd targets" width="365" height="906" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/systemd/linux-systemd-boot-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 **Unit для node_exporter** (`/etc/systemd/system/node_exporter.service`):
 
 ```ini

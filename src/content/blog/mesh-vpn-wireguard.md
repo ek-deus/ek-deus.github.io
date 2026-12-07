@@ -29,6 +29,11 @@ tags: ['Mesh VPN', 'WireGuard', 'VPN', 'network', 'NAT', 'DevOps']
                     при отказе P2P
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/mesh-vpn-wireguard/mesh-control-and-data-archify.svg" alt="Mesh VPN: прямой путь и relay" width="616" height="420" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/mesh-vpn-wireguard/mesh-control-and-data-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 - **Control plane** регистрирует устройства и распространяет открытые ключи, адреса и разрешения. Закрытые ключи остаются на устройствах.
 - **NAT traversal** помогает определить внешние UDP endpoint и проверить прямую связность. Клиенты пробуют отправлять пакеты навстречу друг другу, чтобы создать соответствующие состояния на NAT.
 - **Relay** пересылает зашифрованные пакеты, если прямой путь недоступен. В Tailscale это DERP или настроенный Peer Relay, а в NetBird — NetBird Relay. [Типы соединений Tailscale](https://tailscale.com/docs/reference/connection-types), [ретрансляция в NetBird](https://docs.netbird.io/help/troubleshooting-relayed-connections).

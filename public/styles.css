@@ -9,3 +9,13 @@
 .services-kubernetes-note{display:grid;grid-template-columns:145px 1fr;gap:24px;max-width:850px;margin:43px 0 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.services-kubernetes-note span{color:var(--acid);font:11px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.services-kubernetes-note p{margin:0;color:var(--text);font-size:15px;line-height:1.7}@media(max-width:700px){.services-kubernetes-note{grid-template-columns:1fr;gap:8px;margin-top:32px}.services-kubernetes-note p{font-size:14px}}
 .services-header>p:not(.section-number){max-width:700px;margin:0;color:var(--muted);font-size:clamp(17px,1.6vw,21px);line-height:1.7}
 .resume-downloads{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:-56px 0 52px}.resume-downloads span{margin-right:8px;color:var(--muted);font:11px 'IBM Plex Mono',monospace}.resume-downloads a{border:1px solid var(--line);border-radius:999px;padding:9px 13px;color:var(--acid);font:11px 'IBM Plex Mono',monospace;text-decoration:none}.resume-downloads a:hover{border-color:var(--acid);color:var(--text)}@media(max-width:700px){.resume-downloads{margin:-36px 0 38px}}
+
+.prose .archify-diagram {
+  margin: 24px 0 32px;
+}
+
+.prose .archify-diagram figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.85em;
+}

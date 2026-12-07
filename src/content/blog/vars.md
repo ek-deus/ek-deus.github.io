@@ -29,6 +29,11 @@ heroImage: ''
 └─────────────────────────────────────────────────────────────┘
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/vars/ansible-vars-precedence-archify.svg" alt="Ansible: приоритет app_port" width="1044" height="280" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/vars/ansible-vars-precedence-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 ---
 
 ### Полная таблица приоритетов переменных в Ansible

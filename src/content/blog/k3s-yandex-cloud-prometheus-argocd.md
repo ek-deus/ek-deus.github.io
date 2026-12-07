@@ -30,6 +30,11 @@ tags: ['K3s', 'Kubernetes', 'Yandex Cloud', 'Terraform', 'Ansible', 'Helm', 'Pro
 | Mac → внешний IP `30444/TCP` | NodePort → Argo CD с собственным TLS-сертификатом и экраном входа |
 | Mac → `127.0.0.1:13000` | `kubectl port-forward` до Grafana |
 
+<figure class="archify-diagram">
+  <img src="/images/k3s-yandex-cloud-prometheus-argocd/k3s-monitoring-access-archify.svg" alt="Маршруты доступа к K3s, мониторингу и Argo CD" width="995" height="488" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/k3s-yandex-cloud-prometheus-argocd/k3s-monitoring-access-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 Для короткой демонстрации достаточно одного внешнего IP и двух TLS NodePort. В постоянном окружении балансировщик с DNS и управляемым TLS упрощает обновление сертификатов и централизует правила доступа. Здесь одна ВМ держит control plane и локальные данные. Настройки не предусматривают HA.
 
 Режим `demo_public_access` разрешает подключения к двум TLS NodePort с любых исходных IPv4. Для SSH в командах ниже задаём отдельный `/32`. Доступ к `6443/TCP` остаётся внутри сети кластера, удалённый администратор подключается через SSH. [Доступ к кластеру K3s](https://docs.k3s.io/cluster-access)

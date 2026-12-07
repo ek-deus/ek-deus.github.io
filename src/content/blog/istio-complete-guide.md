@@ -59,6 +59,11 @@ heroImage: ''
      +---------------------------------------------------------------+
 ```
 
+<figure class="archify-diagram">
+  <img src="/images/istio-complete-guide/istio-planes-archify.svg" alt="Istio: control plane и sidecar data plane" width="982" height="332" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/istio-complete-guide/istio-planes-archify.svg">открыть SVG</a></figcaption>
+</figure>
+
 #### 2.1. Control Plane (istiod)
 В современных версиях Istio все функции управления объединены в единый монолитный бинарный файл - **`istiod`**. Это упрощает эксплуатацию и снижает ресурсные затраты Control Plane. Внутри `istiod` выполняются ключевые исторические модули:
 * **Pilot**: отвечает за работу с Kubernetes API (отслеживание подов, сервисов, конечных точек) и преобразование декларативных манифестов Istio (`VirtualService`, `DestinationRule`) в динамическую конфигурацию Envoy xDS API, которая транслируется на прокси-серверы.
@@ -311,6 +316,11 @@ spec:
                   |  +-------------------------------------------+  |    на ejectionTime
                   +-------------------------------------------------+
 ```
+
+<figure class="archify-diagram">
+  <img src="/images/istio-complete-guide/istio-circuit-breaking-archify.svg" alt="Istio: Connection Pool и Outlier Detection" width="778" height="332" loading="lazy" decoding="async">
+  <figcaption>Та же схема в Archify · <a href="/images/istio-complete-guide/istio-circuit-breaking-archify.svg">открыть SVG</a></figcaption>
+</figure>
 
 #### 6.1. Составляющие Circuit Breaker в Istio
 
