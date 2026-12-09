@@ -1,6 +1,7 @@
 ---
 title: 'DNS-записи: справочник от A до ALIAS'
 description: 'Права в Linux: как выдавать (chmod/chown)'
+youtubeId: ''
 pubDate: '2026-10-10'
 tags: ['linux', 'DevOps', 'dns', 'alias']
 heroImage: ''

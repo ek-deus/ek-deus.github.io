@@ -1,6 +1,7 @@
 ---
 title: 'MikroTik RouterOS 7 на практике'
 description: 'Шесть лабораторных работ по эксплуатации MikroTik: Safe Mode, VLAN, firewall, WireGuard, два WAN и диагностика трафика.'
+youtubeId: ''
 pubDate: '2026-12-08'
 tags: ['MikroTik', 'RouterOS', 'Сети']
 ---

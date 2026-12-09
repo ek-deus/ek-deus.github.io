@@ -1,6 +1,7 @@
 ---
 title: '`import_tasks` vs `include_tasks` в Ansible'
 description: '`import_tasks` vs `include_tasks` в Ansible'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['import_tasks', 'DevOps', 'sobes', 'include_tasks','Ansible']
 heroImage: ''

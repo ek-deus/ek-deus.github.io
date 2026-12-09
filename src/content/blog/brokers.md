@@ -1,9 +1,9 @@
 ---
 title: 'Kafka vs RabbitMQ: как выбрать брокер сообщений под архитектуру'
 description: 'Подробное сравнение Apache Kafka и RabbitMQ: модели доставки, хранение, маршрутизация, масштабирование, гарантии обработки и практические сценарии выбора.'
+youtubeId: 'B_Co1W9vWiI'
 pubDate: '2026-11-10'
 tags: ['Kafka', 'RabbitMQ', 'Брокеры сообщений', 'DevOps', 'sobes']
-youtubeId: 'B_Co1W9vWiI'
 heroImage: ''
 ---
 

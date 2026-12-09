@@ -1,6 +1,7 @@
 ---
 title: 'Docker, cgroups и namespaces.md'
 description: 'Docker, cgroups и namespaces.md'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'Docker', 'cgroup', 'namespace']
 heroImage: ''

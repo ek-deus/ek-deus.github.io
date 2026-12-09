@@ -1,6 +1,7 @@
 ---
 title: 'Приоритет переменных'
 description: 'Приоритеты переменных'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'sobes', 'ansible', 'var','kubernetes']
 heroImage: ''

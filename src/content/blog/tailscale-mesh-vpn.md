@@ -1,6 +1,7 @@
 ---
 title: 'Настройка Tailscale: WireGuard, Subnet Router, Exit Node и Grants'
 description: 'Подключаем Linux к Tailscale, настраиваем доступ к офисной подсети и выходной узел. Пример Grants, проверка MagicDNS, прямого соединения и DERP.'
+youtubeId: ''
 pubDate: '2026-11-17'
 tags: ['Mesh VPN', 'WireGuard', 'VPN', 'Tailscale', 'network', 'linux', 'security', 'DevOps']
 ---

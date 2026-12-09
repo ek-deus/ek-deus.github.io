@@ -1,6 +1,7 @@
 ---
 title: 'Права в Linux: как выдавать (chmod/chown), чем отличается симлинк от хардлинка, что такое inode?'
 description: 'Права в Linux: как выдавать (chmod/chown)'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'sobes']
 heroImage: ''

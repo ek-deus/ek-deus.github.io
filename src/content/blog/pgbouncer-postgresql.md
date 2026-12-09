@@ -1,8 +1,8 @@
 ---
 title: 'Масштабирование PostgreSQL с PgBouncer: пулинг соединений без иллюзий'
 description: 'Как PgBouncer сокращает число соединений PostgreSQL, чем отличаются режимы пула, как оценивать лимиты и какие ограничения transaction pooling нужно учитывать.'
-pubDate: '2026-11-09'
 youtubeId: 'UMesQ0Hy8lM'
+pubDate: '2026-11-09'
 tags: ['PostgreSQL', 'PgBouncer', 'DevOps', 'Database', 'sobes']
 ---
 

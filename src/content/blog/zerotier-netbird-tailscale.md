@@ -1,6 +1,7 @@
 ---
 title: 'Tailscale, ZeroTier или NetBird: сравнение Mesh VPN для дома и офиса'
 description: 'Сравниваем Tailscale, ZeroTier и NetBird: WireGuard и виртуальный Ethernet, L2 и L3, собственный сервер, ретрансляторы, маршруты и облачные тарифы.'
+youtubeId: ''
 pubDate: '2026-11-17'
 tags: ['Mesh VPN', 'VPN', 'WireGuard', 'Tailscale', 'ZeroTier', 'NetBird', 'network', 'Self-hosted']
 ---

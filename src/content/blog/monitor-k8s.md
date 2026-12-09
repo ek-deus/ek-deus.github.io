@@ -1,6 +1,7 @@
 ---
 title: 'Мониторинг кластеров Kubernetes.'
 description: 'Мониторинг кластеров Kubernetes.'
+youtubeId: ''
 pubDate: '2026-08-27'
 tags: ['inKubernetesode', 'DevOps', 'linux', 'monitoring']
 heroImage: ''

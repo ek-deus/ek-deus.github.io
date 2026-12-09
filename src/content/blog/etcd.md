@@ -1,6 +1,7 @@
 ---
 title: 'Аварийное восстановление etcd-кластера Kubernetes'
 description: 'Аварийное восстановление etcd-кластера'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'sobes', 'etcd', 'k8s','kubernetes']
 heroImage: ''

@@ -1,6 +1,7 @@
 ---
 title: 'Установка Jitsi Meet на свой сервер с помощью Docker Compose'
 description: 'Пошагово разворачиваем Jitsi Meet из стабильного релиза: DNS, HTTPS, Docker Compose, UDP для Jitsi Videobridge, NAT, аутентификация, диагностика и безопасное обновление.'
+youtubeId: ''
 pubDate: '2026-11-16'
 tags: ['Jitsi Meet', 'Docker', 'Linux', 'WebRTC', 'DevOps']
 heroImage: ''

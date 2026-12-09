@@ -1,6 +1,7 @@
 ---
 title: 'Главное различие между `VACUUM` (обычным/autovacuum) и `VACUUM FULL` в PostgreSQL'
 description: 'VACUUM, VACUUM FULL и PostgreSQL.'
+youtubeId: ''
 pubDate: '2026-08-22'
 tags: ['VACUUM','VACUUMFULL', 'PostgreSQL', 'sobes']
 heroImage: './1782203434.png'

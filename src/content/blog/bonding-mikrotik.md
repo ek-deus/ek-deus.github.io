@@ -1,6 +1,7 @@
 ---
 title: 'Настройка агрегации каналов (Link Aggregation / Bonding) на MikroTik: Отказоустойчивость и балансировка'
 description: 'Настройка агрегации каналов (Link Aggregation / Bonding) на MikroTik: Отказоустойчивость и балансировка'
+youtubeId: ''
 pubDate: '2026-11-19'
 tags: ['DevOps', 'Mikrotik', 'Proxmox', 'Ubuntu']
 heroImage: ''

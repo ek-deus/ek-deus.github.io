@@ -1,8 +1,8 @@
 ---
 title: 'K3s в Yandex Cloud через Terraform и Ansible'
 description: 'Разворачиваем K3s на Ubuntu 24.04 в Yandex Cloud, затем добавляем приватный worker через Terraform-модуль. Object Storage для state, SSH ProxyJump, проверка ClusterIP и очистка стенда.'
-pubDate: '2026-12-05'
 youtubeId: 'hxWhbI6FQ1g'
+pubDate: '2026-12-05'
 tags: ['K3s', 'Kubernetes', 'Yandex Cloud', 'Terraform', 'Ansible', 'DevOps']
 ---
 

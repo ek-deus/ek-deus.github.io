@@ -1,6 +1,7 @@
 ---
 title: 'Bridge VLAN Filtering на MikroTik: trunk, access и CPU port'
 description: 'Матрица VLAN, типы кадров на портах, доступ к CPU и проверка hardware offload в RouterOS 7.'
+youtubeId: ''
 pubDate: '2026-12-08'
 tags: ['MikroTik', 'RouterOS', 'Сети', 'VLAN']
 ---

@@ -1,6 +1,7 @@
 ---
 title: 'Istio в Kubernetes: установка, маршрутизация трафика и mTLS'
 description: 'Практическое руководство по Istio Service Mesh в Kubernetes: установка через istioctl, канареечный деплой с VirtualService, mTLS, AuthorizationPolicy и мониторинг.'
+youtubeId: ''
 pubDate: '2026-11-19'
 tags: ['Istio', 'Kubernetes', 'Service Mesh', 'Envoy', 'mTLS', 'Canary Deployment', 'Prometheus', 'network', 'security', 'DevOps', 'linux']
 heroImage: ''

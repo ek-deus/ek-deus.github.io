@@ -1,6 +1,7 @@
 ---
 title: 'Port Knocking на MikroTik: настройка и ограничения'
 description: 'Настраиваем последовательный Port Knocking в RouterOS для временного доступа к SSH и Winbox и разбираем его ограничения.'
+youtubeId: ''
 pubDate: '2026-10-27'
 tags: ['MikroTik', 'RouterOS', 'security', 'port-knocking', 'network']
 heroImage: ''

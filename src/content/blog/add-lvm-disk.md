@@ -1,6 +1,7 @@
 ---
 title: 'Как расширить диск в Linux (Ubuntu/Debian) без downtime: Пошаговый чеклист'
 description: 'Инструкция и пошаговый чеклист по расширению диска и LVM в Linux без перезагрузки сервера.'
+youtubeId: ''
 pubDate: '2026-11-01'
 tags: ['linux', 'DevOps', 'LVM', 'Proxmox', 'Ubuntu']
 heroImage: ''

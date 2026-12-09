@@ -1,6 +1,7 @@
 ---
 title: 'WireGuard на Linux и MikroTik: настройка туннеля site-to-site'
 description: 'Соединяем Linux и MikroTik RouterOS 7 через WireGuard: ключи, AllowedIPs, статические маршруты, firewall и диагностика ситуации, когда handshake есть, а трафик не идёт.'
+youtubeId: ''
 pubDate: '2026-11-17'
 tags: ['Mesh VPN', 'WireGuard', 'VPN', 'MikroTik', 'RouterOS', 'linux', 'network', 'security', 'DevOps']
 ---

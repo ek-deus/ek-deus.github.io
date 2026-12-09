@@ -1,6 +1,7 @@
 ---
 title: 'Dual WAN на MikroTik: failover при живом линке'
 description: 'Рекурсивные default routes, независимые контрольные адреса и испытание отказа провайдера в RouterOS 7.'
+youtubeId: ''
 pubDate: '2026-12-08'
 tags: ['MikroTik', 'RouterOS', 'Сети', 'Маршрутизация']
 ---

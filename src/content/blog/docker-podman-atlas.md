@@ -1,6 +1,7 @@
 ---
 title: 'Docker и Podman изнутри: от команды до HTTP-запроса'
 description: 'Интерактивный атлас Archify и лабораторная по Docker и Podman. Сравниваем dockerd и Libpod, OCI-образы, публикацию портов, DNS, тома, rootless, Compose и Quadlet.'
+youtubeId: ''
 pubDate: '2026-12-07'
 tags: ['Docker', 'Podman', 'Контейнеры', 'Сети', 'Linux', 'DevOps', 'Archify']
 ---

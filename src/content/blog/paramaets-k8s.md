@@ -1,6 +1,7 @@
 ---
 title: 'Какие важные параметры необходимо указать в манифесте Deployment в Kubernetes?'
 description: 'Deployment, Kubernetes.'
+youtubeId: ''
 pubDate: '2026-08-26'
 tags: ['Kubernetes','Deployment', 'sobes']
 heroImage: './1782203434.png'

@@ -1,6 +1,7 @@
 ---
 title: 'HAProxy: Руководство для начинающих и развертывание в Kubernetes'
 description: 'Аварийное восстановление etcd-кластера'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'HAProxy', 'etcd', 'k8s','kubernetes']
 heroImage: ''

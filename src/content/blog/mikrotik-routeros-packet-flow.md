@@ -1,6 +1,7 @@
 ---
 title: 'Packet Flow на MikroTik: где искать пакет в firewall'
 description: 'Цепочки input, forward и output, порядок dstnat и srcnat, новые соединения и влияние FastTrack.'
+youtubeId: ''
 pubDate: '2026-12-08'
 tags: ['MikroTik', 'RouterOS', 'Сети', 'Firewall']
 ---

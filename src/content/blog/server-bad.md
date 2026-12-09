@@ -1,7 +1,8 @@
 ---
 title: 'Сервер тупит - куда смотреть?'
 description: 'Сервер тупит - куда смотреть'
-pubDate: 'Jul 15 2025'
+youtubeId: ''
+pubDate: '2025-07-15'
 tags: ['linux', 'DevOps', 'sobes']
 heroImage: '../../assets/blog-placeholder-4.jpg'
 ---

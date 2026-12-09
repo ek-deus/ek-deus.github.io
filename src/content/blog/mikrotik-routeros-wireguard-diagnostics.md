@@ -1,6 +1,7 @@
 ---
 title: 'WireGuard на MikroTik: handshake есть, удалённая сеть недоступна'
 description: 'Диагностика WireGuard site-to-site в RouterOS 7: пиры, маршруты, обратный путь, правила firewall и проверка HTTPS.'
+youtubeId: ''
 pubDate: '2026-12-08'
 tags: ['MikroTik', 'RouterOS', 'Сети', 'WireGuard']
 ---

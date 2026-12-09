@@ -1,6 +1,7 @@
 ---
 title: 'Секреты в CI/CD'
 description: 'Аварийное восстановление etcd-кластера'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'sobes', 'ansible', 'CI/CD','secret']
 heroImage: ''

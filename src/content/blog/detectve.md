@@ -1,6 +1,7 @@
 ---
 title: 'Детектив в мире контейнеров: 18 команд kubectl, которые спасут ваш кластер'
 description: 'Основные команды Kubernetes для траблешутинга'
+youtubeId: ''
 pubDate: '2026-06-23'
 tags: ['Kubernetes', 'DevOps', 'Production']
 heroImage: './1782193837.png'

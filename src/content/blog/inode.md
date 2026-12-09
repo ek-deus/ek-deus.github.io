@@ -1,7 +1,9 @@
 ---
 title: 'Закончились inode, а место на диске есть - что произойдёт и почему?'
 description: 'Закончились inode, а место на диске есть - что произойдёт и почему?'
+youtubeId: ''
 pubDate: '2024-07-26'
+tags: []
 heroImage: ''
 ---
 #DevOps #sobes

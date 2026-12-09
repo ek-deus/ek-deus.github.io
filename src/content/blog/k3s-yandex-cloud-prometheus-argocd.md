@@ -1,8 +1,8 @@
 ---
 title: 'K3s в Yandex Cloud с Prometheus, Grafana и Argo CD'
 description: 'Разворачиваем K3s через Terraform и Ansible, устанавливаем kube-prometheus-stack и Argo CD через Helm, проверяем внешний HTTPS и метрики, затем удаляем стенд.'
-pubDate: '2026-12-06'
 youtubeId: '0wfBLF3oQ2M'
+pubDate: '2026-12-06'
 tags: ['K3s', 'Kubernetes', 'Yandex Cloud', 'Terraform', 'Ansible', 'Helm', 'Prometheus', 'Grafana', 'Argo CD']
 ---
 

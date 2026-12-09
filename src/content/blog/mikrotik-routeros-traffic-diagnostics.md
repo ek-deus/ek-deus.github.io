@@ -1,6 +1,7 @@
 ---
 title: 'Диагностика трафика на MikroTik: Torch, Sniffer и счётчики'
 description: 'От тайм-аута TCP до участка сети, где пропадает ответ. Фильтры захвата, FastTrack, hardware offload и Wireshark.'
+youtubeId: ''
 pubDate: '2026-12-08'
 tags: ['MikroTik', 'RouterOS', 'Сети', 'Диагностика']
 ---

@@ -1,6 +1,7 @@
 ---
 title: 'Что такое Mesh VPN на WireGuard и как он работает за NAT'
 description: 'Mesh VPN и схема «звезда» на практике: control plane, прямые соединения WireGuard, NAT traversal, CGNAT и ретрансляторы. Разбираем, когда mesh упрощает удалённый доступ.'
+youtubeId: ''
 pubDate: '2026-11-17'
 tags: ['Mesh VPN', 'WireGuard', 'VPN', 'network', 'NAT', 'DevOps']
 ---

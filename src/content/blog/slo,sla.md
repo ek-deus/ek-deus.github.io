@@ -1,6 +1,7 @@
 ---
 title: 'В чем разница между SLO и SLA?'
 description: 'sla, slo.'
+youtubeId: ''
 pubDate: '2026-08-22'
 tags: ['SLA','SLO', 'sobes']
 heroImage: './1782203434.png'

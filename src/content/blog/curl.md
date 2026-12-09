@@ -1,6 +1,7 @@
 ---
 title: 'curl: первый шаг в мир HTTP-запросов'
 description: 'curl для начинающих: подробное руководство по работе с HTTP/HTTPS запросами, API, файлами, таймингами и отладкой.'
+youtubeId: ''
 pubDate: '2026-10-06'
 tags: ['lan', 'DevOps', 'linux', 'monitoring', 'curl','HTTP', 'SMTP', 'IMAP', 'API']
 heroImage: ''

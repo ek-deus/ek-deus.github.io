@@ -1,6 +1,7 @@
 ---
 title: 'Сигналы SIGTERM vs SIGINT vs SIGKILL - как процесс реагирует, как корректно остановить, когда kill -9'
 description: 'SIGTERM vs SIGINT vs SIGKILL'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'sobes', 'SIGTERM', 'SIGINT','SIGKILL']
 heroImage: ''

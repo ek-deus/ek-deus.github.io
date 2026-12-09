@@ -1,6 +1,7 @@
 ---
 title: 'В чем разница между жесткими и символьными ссылками в файловой системе?'
 description: 'Основные команды Kubernetes для траблешутинга'
+youtubeId: ''
 pubDate: '2026-08-23'
 tags: ['Symlink', 'DevOps', 'linux']
 heroImage: './1782193837.png'

@@ -1,6 +1,7 @@
 ---
 title: 'Процессы чем зомби отличается от осиротевшего; как найти процесс, занявший порт ss,lsof, и убить его'
 description: 'чем зомби отличается от осиротевшего'
+youtubeId: ''
 pubDate: '2026-06-22'
 tags: ['linux', 'DevOps', 'sobes', 'lsof', 'ss','zombie']
 heroImage: ''

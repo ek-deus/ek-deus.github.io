@@ -1,6 +1,7 @@
 ---
 title: 'MikroTik Safe Mode: как менять RouterOS с проверяемым откатом'
 description: 'Резервная копия, экспорт, сухой импорт и проверка доступа перед фиксацией сетевых изменений в RouterOS 7.'
+youtubeId: ''
 pubDate: '2026-12-08'
 tags: ['MikroTik', 'RouterOS', 'Сети']
 ---

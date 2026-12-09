@@ -1,6 +1,7 @@
 ---
 title: 'Сетевой траблшутинг: диагностика от IP до пакетов'
 description: 'Практическое руководство по сетевой диагностике: адреса, DNS, порты, маршруты, HTTP и анализ трафика.'
+youtubeId: ''
 pubDate: '2026-10-29'
 tags: ['network', 'linux', 'dns', 'ping', 'traceroute', 'mtr', 'nmap', 'curl', 'tcpdump', 'wireshark']
 heroImage: ''

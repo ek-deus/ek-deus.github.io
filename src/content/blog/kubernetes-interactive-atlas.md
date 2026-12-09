@@ -1,6 +1,7 @@
 ---
 title: 'Kubernetes изнутри: интерактивная карта от kubectl до пакета'
 description: 'Интерактивные схемы Archify и лабораторная: разбираем Kubernetes API, scheduler, kubelet, DNS, Service, CNI, Gateway, хранение, безопасность и эксплуатацию на одном HTTP-приложении.'
+youtubeId: ''
 pubDate: '2026-12-07'
 tags: ['Kubernetes', 'Архитектура', 'Сети', 'DevOps', 'Archify']
 ---

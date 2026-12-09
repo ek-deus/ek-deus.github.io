@@ -1,6 +1,7 @@
 ---
 title: 'Headscale: настройка собственного сервера для клиентов Tailscale'
 description: 'Как развернуть Headscale на Linux, настроить HTTPS, зарегистрировать клиент Tailscale и проверить политики, DERP, резервное копирование и совместимость.'
+youtubeId: ''
 pubDate: '2026-11-17'
 tags: ['Mesh VPN', 'WireGuard', 'VPN', 'Headscale', 'Tailscale', 'Self-hosted', 'linux', 'DevOps']
 ---
